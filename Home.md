@@ -1,4 +1,5 @@
 ### Welcome to the repo1 wiki!
+[[img/image02.png]]
 
 Here you can see what I do# ala ma kota
 ### Szumi dokoula las
